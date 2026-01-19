@@ -1,17 +1,17 @@
 import React from 'react'
 import Navbar from './Navbar'
-import Searchbar from './Search'
+import Search from './Search'
 import Chats from './Chats'
 
 
-const sidebar = () => {
+const Sidebar = () => {
   return (
     <div className="sidebar">
-    <Navbar />
-      <Searchbar/>
+      <Navbar />
+      <Search/>
       <Chats />
     </div>
   )
 }
 
-export default sidebar
+export default Sidebar
